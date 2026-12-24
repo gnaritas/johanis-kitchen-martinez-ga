@@ -1,0 +1,52 @@
+{
+  "slug": "johanis-kitchen-martinez-ga",
+  "biz": "Johanis' Kitchen Latin Flavor Restaurant",
+  "detail_name": "Johanis\u2019 Kitchen Latin Flavor Restaurant",
+  "matched_name": "Johanis\u2019 Kitchen Latin Flavor Restaurant",
+  "matched_addr": "3568 River Watch Pkwy, Martinez, GA 30907",
+  "fid": "0x88f9d33a1b751d37:0x768a4eceacc06ac7",
+  "source": "google-maps-listing",
+  "harvested": "2026-12-23T19:19:16-0800",
+  "count": 4,
+  "photos": [
+    {
+      "file": "photo-1.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg1Jg4lsE6660E8V5DDtqE5vrKTERQZesmMU9ZMs7jv7Ordjo4i5ZxvhH_b4bC4v9mBS4wmV7b9dVMwpy-vcA8OPSPMe_zXpQ3i4Rn8r34QfG9cse_1sLLPnt-Sn7F-CN9JXjbOxNO8k9Z7=w900-h675-p-k-no",
+      "bytes": 68539,
+      "w": 640,
+      "h": 480,
+      "sha256": "c9687eb543b5be8940e5ed1f562b61643abbf68f34d522b2707f81946a0d3ca0",
+      "alt": "Johanis' Kitchen storefront with patio tables on River Watch Parkway, Martinez"
+    },
+    {
+      "file": "photo-3.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhFNLnShfoLrR8Oqvd3ThCNNyYgJstYrCnQMixntu9bVnJKNY5nM_wDSgwuVkAC3Pz3yAeuW9WqX0uzh258pqXe_UiAEEnqisNL_XHUuJx_6LYYjOvdKgUZavMSs53qgydVG69uUzP8YMdY=w900-h675-p-k-no",
+      "bytes": 45754,
+      "w": 640,
+      "h": 480,
+      "sha256": "3ff0b0f070a46aa8bb2781561d1349193e5a184a7f463f69857b10257ca390b2",
+      "alt": "Pressed sandwich with avocado and crema on checkered paper at Johanis' Kitchen"
+    },
+    {
+      "file": "photo-4.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAeV2ahtp0DsHMKgSw0dafhg0kfPoDG765pYuRmSe42RPbOzfOa0yx32Unewy1gmfccdstLQ5RPEBm63Gs4Oht4fshtBYMqLsbsjHQYrpsyRdmpw61wVnKzT2w8o4AeVhugZJ07h25BRk=w900-h675-p-k-no",
+      "bytes": 71334,
+      "w": 640,
+      "h": 480,
+      "sha256": "20cb71ee351f0759e8123a4ebe02669600448f28e91fc17895b95b9a8a22eb92",
+      "alt": "Rice bowl ringed with fried plantains, grilled meat, and a little Panamanian flag"
+    },
+    {
+      "file": "photo-6.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3bTNfWHcKDu-U9TEAtgdboVhJJdx5DXp2R9f4UC1wvWbxV0awlm4Ui9Ul-OeTgkWxsQqCGB3kV6fZHi5qAIEsf3SZxEm180bCqrf2djiuF7JrSKuin9GEDjPkYQ7Crc8IB6YHyFn5Bemb=w900-h675-p-k-no",
+      "bytes": 34635,
+      "w": 640,
+      "h": 480,
+      "sha256": "c2b3dc8b1e0160990d923847f5d9c105b45823963ed7181ea45073f1f1f88c95",
+      "alt": "Golden fried empanadas with a dipping sauce at Johanis' Kitchen"
+    }
+  ],
+  "photos_available_on_listing": 10,
+  "available": 10,
+  "notes": "Vision audit 2026-12-23 (6-tile contact sheet): tile-1 signage reads 'Johanis KITCHEN LATIN FLAVOR' = own shop; no tile names a different business; no stock. Gallery four = storefront + three strongest food tiles (photo-2 is a two-image collage, photo-5 frames diners mid-meal \u2014 both kept out of the four). All files resized to 640px width 2026-12-23 to clear the 500KB first-party weight gate (_verify.py); unused candidates deleted from disk. Selection order = gallery display order."
+}

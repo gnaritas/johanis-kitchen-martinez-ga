@@ -1,0 +1,164 @@
+/* Johanis' Kitchen Latin Flavor Restaurant — custom sheet (no frameworks, no third-party JS)
+   Palette: canal green / corn cream / ají red / plantain gold. Georgia display, Trebuchet UI. */
+*{box-sizing:border-box}
+:root{
+  --deep:#14402f; --deep2:#0c2b1f; --cream:#f8f1e0; --paper:#fffdf6;
+  --red:#c2452d; --red-dk:#93301c; --gold:#dfa43a; --ink:#262b21; --mute:#6f6656; --line:#ddcfb1;
+}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font:16px/1.65 Georgia,"Times New Roman",serif}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;margin:0 0 .5em}
+h1 em,h2 em{color:var(--red);font-style:italic}
+a{color:var(--red-dk)}
+img{max-width:100%}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--gold);color:#231a05;padding:8px 14px;border-radius:8px;z-index:9}
+/* ---------- mast ---------- */
+.mast{background:var(--deep2);padding:14px 20px 12px;border-bottom:3px solid var(--red);
+  display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.15}
+.brand b{color:var(--cream);font:700 20px/1.1 Georgia,serif;letter-spacing:.06em}
+.brand i{color:var(--gold);font:600 10.5px/1.4 "Trebuchet MS",Verdana,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{color:#e9e3cf;text-decoration:none;font:600 12.5px/1 "Trebuchet MS",Verdana,sans-serif;
+  letter-spacing:.07em;text-transform:uppercase;padding:9px 11px;border-radius:999px}
+.nav a:hover{background:rgba(223,164,58,.18);color:#fff}
+/* ---------- layout ---------- */
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.wrap.narrow{max-width:780px}
+.block{padding:58px 0}
+.block.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kicker{color:var(--red-dk);font:700 12px/1.4 "Trebuchet MS",Verdana,sans-serif;
+  letter-spacing:.18em;text-transform:uppercase;margin:0 0 10px}
+.deck{font-size:18px;color:#3c4133;max-width:62ch}
+/* ---------- hero ---------- */
+.hero{background:
+  radial-gradient(1100px 420px at 78% -10%, rgba(223,164,58,.16), transparent 60%),
+  repeating-linear-gradient(135deg, transparent 0 26px, rgba(248,241,224,.045) 26px 27px),
+  linear-gradient(160deg, var(--deep) 0%, var(--deep2) 90%);
+  padding:72px 0 60px;color:var(--cream)}
+.hero .kicker{color:var(--gold)}
+.hero h1{font-size:clamp(30px,4.6vw,46px);color:#fdf8ea;max-width:21ch;margin-bottom:.35em}
+.hero h1 em{color:var(--gold)}
+.hero .deck{color:#e6dfca}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 26px}
+.chip{border:1px solid rgba(248,241,224,.4);border-radius:999px;padding:7px 13px;
+  font:600 11.5px/1.2 "Trebuchet MS",Verdana,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#f2ead4}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+/* ---------- buttons ---------- */
+.btn{display:inline-block;text-decoration:none;border-radius:999px;cursor:pointer;
+  font:700 13.5px/1.2 "Trebuchet MS",Verdana,sans-serif;letter-spacing:.06em;text-transform:uppercase;
+  padding:14px 24px;border:2px solid transparent}
+.btn.big{background:var(--red);color:#fff;border-color:var(--red)}
+.btn.big:hover{background:var(--red-dk);border-color:var(--red-dk)}
+.btn.line{border-color:rgba(248,241,224,.65);color:var(--cream);background:transparent}
+.btn.line:hover{border-color:var(--gold);color:var(--gold)}
+.btn.rline{border-color:var(--red);color:var(--red-dk);background:transparent}
+.btn.rline:hover{background:var(--red);color:#fff}
+.telchip{font:600 14px/1 "Trebuchet MS",Verdana,sans-serif;letter-spacing:.03em;color:#f6efda}
+.telchip a{color:#f6efda}
+.hero .telchip a:hover{color:var(--gold)}
+/* ---------- hours strip ---------- */
+.strip{background:var(--red);color:#fff}
+.strip .wrap{display:flex;gap:26px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+.strip p{margin:0;font-size:16.5px}
+.strip a{color:#fff;font-weight:700}
+/* ---------- cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--red);
+  border-radius:14px;padding:22px 22px 18px;box-shadow:0 12px 26px -20px rgba(12,43,31,.45)}
+.card h3{font-size:21px}
+.card p{font-size:15px;color:#4b5140;margin:0 0 14px}
+.go{display:inline-block;font:700 12px/1 "Trebuchet MS",Verdana,sans-serif;letter-spacing:.09em;
+  text-transform:uppercase;text-decoration:none;color:var(--red-dk)}
+.go:hover{color:var(--red)}
+/* ---------- hours card (home) ---------- */
+.hoursgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.hourcard{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center}
+.hourcard b{display:block;font:700 12px/1.4 "Trebuchet MS",Verdana,sans-serif;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--red-dk);margin-bottom:6px}
+.hourcard span{font-size:19px}
+/* ---------- story ---------- */
+.cols{display:grid;grid-template-columns:1.45fr 1fr;gap:44px;align-items:start}
+.prose p{max-width:66ch}
+.prose h2{font-size:30px}
+blockquote{margin:26px 0;padding:4px 0 4px 20px;border-left:4px solid var(--gold);
+  font:italic 21px/1.5 Georgia,serif;color:var(--deep2)}
+blockquote cite{display:block;font:600 12px/1.5 "Trebuchet MS",Verdana,sans-serif;
+  font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-top:8px}
+ul.ticks{list-style:none;margin:18px 0 0;padding:0}
+ul.ticks li{padding:7px 0 7px 26px;position:relative;font-size:16px;color:#3c4133}
+ul.ticks li::before{content:"✓";position:absolute;left:0;top:6px;color:var(--red);font:700 15px/1.6 "Trebuchet MS",Verdana,sans-serif}
+/* ---------- menu page ---------- */
+.menu-sec{margin:34px 0 0}
+.menu-sec h2{font-size:24px;color:var(--deep2);border-bottom:2px solid var(--gold);display:inline-block;padding-bottom:4px}
+.dish{display:flex;align-items:baseline;gap:10px;border-bottom:1px dashed var(--line);padding:13px 0}
+.dish b{font-size:19px;white-space:nowrap}
+.dots{flex:1;border-bottom:2px dotted #c9bb9b;transform:translateY(-4px)}
+.dish .price{font:700 15px "Trebuchet MS",Verdana,sans-serif;color:var(--mute)}
+.dish p{flex-basis:100%;margin:6px 0 0}
+.dish{flex-wrap:wrap}
+.dish p{font-size:14.5px;color:var(--mute);max-width:64ch}
+.menu-note{font-size:14px;color:var(--mute);font-style:italic;margin-top:26px}
+/* ---------- reviews ---------- */
+.rate{display:flex;gap:18px;align-items:baseline;margin:24px 0 8px}
+.rate b{font:700 62px/1 Georgia,serif;color:var(--red)}
+.rate .stars{color:var(--gold);font-size:26px;letter-spacing:2px}
+.rate span{font-size:15px;color:var(--mute)}
+/* ---------- faq ---------- */
+.faq dt{font:700 18px/1.4 Georgia,serif;color:var(--deep2);margin-top:22px}
+.faq dd{margin:6px 0 0;font-size:15.5px;color:#4b5140;max-width:66ch}
+/* ---------- contact form ---------- */
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:28px;
+  box-shadow:0 12px 26px -20px rgba(12,43,31,.45)}
+.field{margin:0 0 16px}
+.field label{display:block;font:700 12px/1.4 "Trebuchet MS",Verdana,sans-serif;
+  letter-spacing:.09em;text-transform:uppercase;color:var(--red-dk);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1.5px solid var(--line);
+  border-radius:9px;background:#fff;color:var(--ink);font:15.5px/1.5 Georgia,serif}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--red);border-color:var(--red)}
+.field textarea{min-height:140px;resize:vertical}
+.formnote{font-size:13.5px;color:var(--mute);margin:14px 0 0}
+.map{border-radius:14px;overflow:hidden;border:1px solid var(--line);margin-top:20px}
+.map iframe{display:block;width:100%;height:320px;border:0}
+/* ---------- gallery (injected) ---------- */
+.gph{background:#fff;border-top:3px solid var(--gold);border-bottom:1px solid var(--line);padding:44px 0}
+.gph-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.gph-kicker{color:var(--red-dk);font:700 12px/1.4 "Trebuchet MS",Verdana,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin:0 0 6px}
+.gph-h3{font-size:26px;margin:0;color:var(--deep2)}
+.gph-note{font-size:14px;color:var(--mute);margin:8px 0 0;max-width:56ch}
+.gph-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.gph .shot{margin:0;border-radius:12px;overflow:hidden;background:#f4ede0;border:1px solid var(--line)}
+.gph .shot img{display:block;width:100%;height:212px;object-fit:cover}
+.gph .cap{padding:8px 11px;font:600 11px/1.45 "Trebuchet MS",Verdana,sans-serif;letter-spacing:.05em;color:var(--mute);text-transform:uppercase}
+/* ---------- footer ---------- */
+.footline{background:var(--deep);color:#e9e3cf;padding:44px 20px 30px;text-align:center}
+.fnap{font-style:normal;font:15px/2 Georgia,serif;color:#f2ecd9}
+.fnap a{color:#f2ecd9}
+.fnap a:hover{color:var(--gold)}
+.fcta{margin:20px 0 14px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.footline .btn.line{border-color:rgba(233,227,207,.55);color:#e9e3cf}
+.footline .btn.line:hover{border-color:var(--gold);color:var(--gold)}
+.footline p{margin:12px 0 0;font-size:13.5px;color:#cfc8b2}
+.footline p a{color:#e9e3cf}
+.fcopy{font-size:12.5px;color:#a9a48f}
+/* ---------- utility pages ---------- */
+.util{padding:90px 22px 70px;text-align:center}
+.util h1{font-size:clamp(28px,4vw,40px)}
+.util p{max-width:46ch;margin:0 auto 14px}
+.util .cta{display:flex;gap:12px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+.back{font:700 12.5px/1 "Trebuchet MS",Verdana,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .cards,.hoursgrid{grid-template-columns:1fr 1fr}
+  .cols{grid-template-columns:1fr;gap:26px}
+  .gph-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  .hero{padding:52px 0 44px}
+  .cards,.hoursgrid{grid-template-columns:1fr}
+  .block{padding:44px 0}
+  .mast{flex-direction:column;align-items:flex-start}
+  .gph .shot img{height:190px}
+}
